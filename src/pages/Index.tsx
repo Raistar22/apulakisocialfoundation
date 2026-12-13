@@ -8,7 +8,6 @@ import EventHighlight from "@/components/EventHighlight";
 import Objectives from "@/components/Objectives";
 import ResearchReport from "@/components/ResearchReport";
 import FunPicnicEvent from "@/components/FunPicnicEvent";
-import LatestUpdates from "@/components/LatestUpdates";
 import RecyclingProject from "@/components/RecyclingProject";
 import Footer from "@/components/Footer";
 
@@ -19,7 +18,6 @@ const Index = () => {
       <main>
         <Hero />
         <AboutUs />
-        <LatestUpdates />
         <ActivitiesCarousel />
         <ClimateImpact />
         <DiwaliEvent />
